@@ -53,3 +53,7 @@ reports/
 .DS_Store
 Thumbs.db
 Desktop.ini
+
+# editor and agent backup files
+*.bak-*
+*.bak_*
